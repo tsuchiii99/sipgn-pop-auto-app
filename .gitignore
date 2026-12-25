@@ -1,0 +1,39 @@
+# Build outputs & Gradle cache
+*.iml
+.gradle/
+.kotlin/
+build/
+app/build/
+app/release/
+out/
+captures/
+
+# IDE & OS files
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local SDK configuration
+local.properties
+
+# Keystores & signing secrets (JANGAN PERNAH upload ke GitHub!)
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+google-services.json
+
+# Built APK / AAB
+*.apk
+*.aab
+
+# Heap dumps & logs
+*.hprof
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# External navigation / generated
+.externalNativeBuild/
+.cxx/
