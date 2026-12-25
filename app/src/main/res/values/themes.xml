@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema utama app — kompatibel dengan Jetpack Compose, tanpa ActionBar -->
+    <style name="Theme.SipgnApp" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Background warna gelap SIPGN -->
+        <item name="android:windowBackground">@color/sipgn_bg</item>
+        <item name="android:statusBarColor">@color/sipgn_bg</item>
+        <item name="android:navigationBarColor">@color/sipgn_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
