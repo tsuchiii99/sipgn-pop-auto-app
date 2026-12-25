@@ -1,0 +1,1 @@
+# C-Users-ZALL-.gemini-antigravity-scratch-sipgn-auto-app
